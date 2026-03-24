@@ -1,0 +1,52 @@
+# YOLOv8 Training Configuration
+# This file defines the dataset paths and class names for YOLO training
+
+# Path to the dataset root directory (relative to this file or absolute)
+path: dataset  # Dataset root directory
+
+# Training and validation image directories
+train: train/images  # Training images (relative to 'path')
+val: val/images      # Validation images (relative to 'path')
+
+# Number of classes
+nc: 8
+
+# Class names (COCO dataset classes for vehicles)
+# You can customize these based on your specific dataset
+names:
+  0: person
+  1: bicycle
+  2: car
+  3: motorcycle
+  4: airplane
+  5: bus
+  6: train
+  7: truck
+
+# If you want to train only on specific vehicle classes, you can modify:
+# Option 1: Remap class indices (e.g., use only vehicles)
+# names:
+#   0: vehicle
+#
+# Option 2: Create custom class mapping
+# For custom training with only vehicles, use:
+# names:
+#   0: car
+#   1: truck
+#   2: bus
+#   3: motorcycle
+
+# ------------------------------------------------------------------
+# Alternative: Simplified Vehicle-Only Configuration
+# ------------------------------------------------------------------
+# If you want to train only on vehicles, create a separate config:
+#
+# path: dataset_vehicles
+# train: train/images
+# val: val/images
+# nc: 4
+# names:
+#   0: car
+#   1: truck
+#   2: bus
+#   3: motorcycle
